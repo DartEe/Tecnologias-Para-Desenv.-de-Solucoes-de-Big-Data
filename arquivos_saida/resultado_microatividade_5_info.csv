@@ -1,0 +1,7 @@
+Coluna;Tipo de Dado;Valores Nulos;Valores Não Nulos
+ID;int64;0;32
+Duration;int64;0;32
+Date;object;1;31
+Pulse;int64;0;32
+Maxpulse;int64;0;32
+Calories;object;2;30
